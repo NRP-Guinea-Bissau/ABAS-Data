@@ -72,7 +72,7 @@ inputs:
     source: https://raw.githubusercontent.com/NRP-Guinea-Bissau/SDG-Data/refs/heads/develop/data/Series_Indicadores_ABAS_GNB.xml
     dsd: https://raw.githubusercontent.com/NRP-Guinea-Bissau/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
-      REF_AREA|[GW]: ''
+      REF_AREA|GW: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
