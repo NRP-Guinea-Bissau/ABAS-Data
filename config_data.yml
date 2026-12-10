@@ -69,10 +69,10 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_StructureSpecific
-    source: SDG SOURCE XML FILE
-    dsd: SDG SOURCE DSD
+    source: https://raw.githubusercontent.com/NRP-Guinea-Bissau/SDG-Data/refs/heads/develop/data/Series_Indicadores_ABAS_GNB.xml
+    dsd: https://raw.githubusercontent.com/NRP-Guinea-Bissau/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
-      REF_AREA|[COUNTRYCODE]: ''
+      REF_AREA|GW: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
@@ -85,7 +85,7 @@ inputs:
     import_observation_attributes: false
     import_codes: true
     indicator_id_map:
-     'SDG INDICATOR CODE': ABASCODE
+     'SG_GEN_PARL': ABAS5-5-1
 
 #  the indicator configuration files for each indicator
   - class: InputYamlMeta
