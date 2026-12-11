@@ -85,7 +85,10 @@ inputs:
     import_observation_attributes: false
     import_codes: true
     indicator_id_map:
-     'SG_GEN_PARL': ABAS5-5-1
+      SG_GEN_PARL: ABAS2-12-2
+      SH_H2O_SAFE: ABAS2-4-1
+      IT_MOB_4G: ABAS5-7-1
+      IT_NET_USER: ABAS5-7-2
 
 #  the indicator configuration files for each indicator
   - class: InputYamlMeta
